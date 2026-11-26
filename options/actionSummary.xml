@@ -94,7 +94,7 @@
       <i c="1" l="1782305418969" />
     </e>
     <e n="CloseProject">
-      <i c="332" l="1795681673254" />
+      <i c="333" l="1795681834215" />
     </e>
     <e n="CodeCompletion">
       <i c="174" l="1794829625760" />
@@ -460,7 +460,7 @@
       <i c="1" l="1776676987277" />
     </e>
     <e n="Terminal.NewTab">
-      <i c="69" l="1794483937060" />
+      <i c="70" l="1795681811117" />
     </e>
     <e n="Terminal.Paste">
       <i c="214" l="1795427734712" />
@@ -532,7 +532,7 @@
       <i c="9" l="1790324988599" />
     </e>
     <e n="Tool_Git__Git add and commit">
-      <i c="1581" l="1795681112633" />
+      <i c="1582" l="1795681735463" />
     </e>
     <e n="Tool_Gradle_ gradlew clean build">
       <i c="1" l="1791875268413" />
@@ -580,7 +580,7 @@
       <i c="1" l="1785842663990" />
     </e>
     <e n="WelcomeScreen.RevealIn">
-      <i c="32" l="1794317672347" />
+      <i c="33" l="1795681683783" />
     </e>
     <e n="com.android.build.output.LongDownloadsNotifier$notifyIfTimeElapsed$1$1">
       <i c="3" l="1782220936447" />
@@ -727,13 +727,13 @@
       <i c="2" l="1790941129574" />
     </e>
     <e n="com.intellij.openapi.wm.impl.SquareAnActionButton">
-      <i c="1675" l="1795526410362" />
+      <i c="1676" l="1795681795652" />
     </e>
     <e n="com.intellij.platform.lvcs.impl.ui.ActivityViewKt$dumbAwareAction$1">
       <i c="1" l="1776688758142" />
     </e>
     <e n="com.intellij.terminal.frontend.action.SendShortcutToTerminalAction">
-      <i c="11588" l="1795427735689" />
+      <i c="11590" l="1795681815951" />
     </e>
     <e n="com.intellij.terminal.frontend.action.TerminalRenameTabAction">
       <i c="1" l="1794318683525" />

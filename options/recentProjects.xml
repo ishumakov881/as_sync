@@ -82,22 +82,6 @@
             </RecentProjectMetaInfo>
           </value>
         </entry>
-        <entry key="$APPLICATION_CONFIG_DIR$">
-          <value>
-            <RecentProjectMetaInfo frameTitle="AndroidStudio2026.1.1 – BestsellersSCREEN.kt.child.0.kt" projectWorkspaceId="32Gujtm9RIMmBzRCk41luVGT4Pm">
-              <option name="activationTimestamp" value="1784730207468" />
-              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
-              <option name="build" value="AI-261.23567.138.2611.15646644" />
-              <option name="buildTimestamp" value="1781560680000" />
-              <option name="colorInfo">
-                <RecentProjectColorInfo associatedIndex="1" />
-              </option>
-              <frame x="260" y="25" width="1400" height="1000" />
-              <option name="productionCode" value="AI" />
-              <option name="projectOpenTimestamp" value="1784730112561" />
-            </RecentProjectMetaInfo>
-          </value>
-        </entry>
         <entry key="$USER_HOME$/AndroidStudioProjects/AItest">
           <value>
             <RecentProjectMetaInfo frameTitle="AItest – BakingScreen.kt [AItest.app.main]" projectWorkspaceId="3HGIwRuDuHRYbLOUWGzHEiiBJI6">
@@ -550,9 +534,25 @@
             </RecentProjectMetaInfo>
           </value>
         </entry>
+        <entry key="$APPLICATION_CONFIG_DIR$">
+          <value>
+            <RecentProjectMetaInfo frameTitle="AndroidStudio2026.2.2 – BestsellersSCREEN.kt.child.0.kt" projectWorkspaceId="32Gujtm9RIMmBzRCk41luVGT4Pm">
+              <option name="activationTimestamp" value="1795681794368" />
+              <option name="binFolder" value="$APPLICATION_HOME_DIR$/bin" />
+              <option name="build" value="AI-262.10968.63.2622.16840690" />
+              <option name="buildTimestamp" value="1793865000000" />
+              <option name="colorInfo">
+                <RecentProjectColorInfo associatedIndex="1" />
+              </option>
+              <frame x="260" y="25" width="1400" height="1000" />
+              <option name="productionCode" value="AI" />
+              <option name="projectOpenTimestamp" value="1795681725456" />
+            </RecentProjectMetaInfo>
+          </value>
+        </entry>
       </map>
     </option>
-    <option name="lastOpenedProject" value="$USER_HOME$/Desktop/NOS" />
+    <option name="lastOpenedProject" value="$APPLICATION_CONFIG_DIR$" />
     <option name="lastProjectLocation" value="$USER_HOME$/Desktop" />
   </component>
 </application>
