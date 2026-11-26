@@ -1,37 +1,52 @@
 <application>
   <component name="KoinServiceState">
-    <option name="data" value="c6CCWmcUMaqGknZID89wETcfOXN43/J8grAJ94B1b+eMJldMHqcN38tbUwBJmyn4wfUhB4fRo0GSyIRxfJlG0EGFU49aCSxzyhJSbkigxxe+6gfHl8BPz8k4MT89bNQvWeKqeaYYM6wKLFX82/oAWLKnTIbzTaYlThqZ+XbaavU2AT1PMDFzMlgHlAQDLqgkA0DS2Dv1FyHfiPTKDLbRHN/ZLrk4LbYW7FaEkU/nrWmxv8R2lnq6tA+nnBpfFKYnDVY5v8sIAI+phyuAZs3U+OYUVUuzw+7P2Q==" />
     <option name="deviceId" value="fc5c8af5-e67a-4437-bcc8-45399a9117f9" />
     <option name="f" value="true" />
     <option name="lastMetric">
       <map>
+        <entry key="142dbd5e" value="1792567180618" />
+        <entry key="1804a6c0" value="1795595669988" />
+        <entry key="183bbf45" value="1788937763336" />
+        <entry key="1884abff" value="1788507918875" />
+        <entry key="28301eae" value="1787907827814" />
         <entry key="2ab490c6" value="1772523980241" />
         <entry key="2bf50472" value="1772437563134" />
         <entry key="3590e8d5" value="1784811268356" />
         <entry key="39054671" value="1767685387712" />
+        <entry key="49141d52" value="1794299048185" />
         <entry key="4b861540" value="1770015439632" />
         <entry key="4f6349a9" value="1785488825825" />
+        <entry key="504b663c" value="1788248168015" />
         <entry key="51b460d2" value="1785394671406" />
         <entry key="5f9578b6" value="1772699363223" />
         <entry key="659cbd02" value="1779112126285" />
         <entry key="69353283" value="1769432628035" />
         <entry key="6f06bb65" value="1769435333754" />
+        <entry key="736ff2e0" value="1792397825294" />
+        <entry key="8d6366d5" value="1791534526003" />
         <entry key="9097335e" value="1786353698441" />
         <entry key="9314546" value="1785842899666" />
-        <entry key="a5283ae8" value="1785744269566" />
+        <entry key="a5283ae8" value="1792671542646" />
         <entry key="a8fd0a72" value="1767705584351" />
         <entry key="b018e766" value="1787318707183" />
-        <entry key="b7ab70b6" value="1787553525828" />
+        <entry key="b7ab70b6" value="1794298789886" />
         <entry key="b8978259" value="1781185786583" />
         <entry key="bd711e0d" value="1770121024443" />
         <entry key="be243522" value="1765978858893" />
+        <entry key="bf99956f" value="1790167782863" />
         <entry key="c65a52" value="1787316877592" />
+        <entry key="cd8035a0" value="1787833409970" />
+        <entry key="cecf6015" value="1788434970038" />
         <entry key="cf242cf5" value="1768997104126" />
         <entry key="d4b2b881" value="1766666234114" />
+        <entry key="d5f7f297" value="1791202628960" />
         <entry key="e2293b3d" value="1768998390179" />
         <entry key="e2b44f6e" value="1781077184018" />
         <entry key="e7b01967" value="1785404861076" />
+        <entry key="e870e8aa" value="1793349254652" />
+        <entry key="eda034f5" value="1792396876280" />
         <entry key="f11efd0d" value="1772695551187" />
+        <entry key="f4d63d6d" value="1794990189006" />
         <entry key="f72d7db5" value="1766738424101" />
       </map>
     </option>
