@@ -67,9 +67,9 @@
     "MemberChooser.showClasses": "true",
     "MoveFile.OpenInEditor": "true",
     "NEXT_SURVEY_TIMESTAMP": "2026-08-31T09:46:34.961625200Z",
-    "NextRunPlatformUpdateBuild": "AI-262.10968.63.2622.16975389",
+    "NextRunPlatformUpdateBuild": "AI-262.10968.63.2622.17032966",
     "NextRunPlatformUpdateSelfBuild": "AI-262.10968.63.2622.16840690",
-    "NextRunPlatformUpdateVersion": "Rabbit 2 | 2026.2.2 Patch 2",
+    "NextRunPlatformUpdateVersion": "Rabbit 2 | 2026.2.2 Patch 3",
     "PluginConfigurable.selectionTab": "1",
     "RunOnceActivity.TerminalFontSettingsService.fixStoredNonMonospacedFonts": "true",
     "RunOnceActivity.TerminalOptionsProvider.TerminalEngineMigration.2026.1": "true",
@@ -139,7 +139,7 @@
     "previousColorScheme": "_@user_Dark",
     "promo.ignore.suggested.ide": "true",
     "registry.to.advanced.settings.migration.build": "AI-262.10968.63.2622.16840690",
-    "studio.activity.count": "12",
+    "studio.activity.count": "0",
     "studio.bot.first.time.shown": "true",
     "studio.bot.shown": "true",
     "studio.ml.bot.history.legacySessionRestored": "true",
@@ -197,7 +197,7 @@
   }
 }]]></component>
   <component name="ReworkedTerminalUsage"><![CDATA[{
-  "enterKeyPressedTimes": 6947,
+  "enterKeyPressedTimes": 6949,
   "completionPopupShownTimes": 10,
   "completionItemChosenTimes": 4,
   "firstIdeSessionMoment": {

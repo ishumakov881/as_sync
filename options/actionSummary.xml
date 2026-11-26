@@ -253,7 +253,7 @@
       <i c="3" l="1791986996742" />
     </e>
     <e n="Git.ResolveConflicts">
-      <i c="6" l="1793360693203" />
+      <i c="7" l="1795681866437" />
     </e>
     <e n="GitCheckoutAction">
       <i c="149" l="1794483433005" />
@@ -397,7 +397,7 @@
       <i c="1" l="1795526095782" />
     </e>
     <e n="SaveAll">
-      <i c="296" l="1794300197854" />
+      <i c="297" l="1795681868156" />
     </e>
     <e n="SearchEverywhere">
       <i c="233" l="1794990145660" />
@@ -460,7 +460,7 @@
       <i c="1" l="1776676987277" />
     </e>
     <e n="Terminal.NewTab">
-      <i c="70" l="1795681811117" />
+      <i c="71" l="1795681876781" />
     </e>
     <e n="Terminal.Paste">
       <i c="214" l="1795427734712" />
@@ -532,7 +532,7 @@
       <i c="9" l="1790324988599" />
     </e>
     <e n="Tool_Git__Git add and commit">
-      <i c="1582" l="1795681735463" />
+      <i c="1583" l="1795681860126" />
     </e>
     <e n="Tool_Gradle_ gradlew clean build">
       <i c="1" l="1791875268413" />
@@ -727,13 +727,13 @@
       <i c="2" l="1790941129574" />
     </e>
     <e n="com.intellij.openapi.wm.impl.SquareAnActionButton">
-      <i c="1676" l="1795681795652" />
+      <i c="1677" l="1795681870101" />
     </e>
     <e n="com.intellij.platform.lvcs.impl.ui.ActivityViewKt$dumbAwareAction$1">
       <i c="1" l="1776688758142" />
     </e>
     <e n="com.intellij.terminal.frontend.action.SendShortcutToTerminalAction">
-      <i c="11590" l="1795681815951" />
+      <i c="11592" l="1795681880407" />
     </e>
     <e n="com.intellij.terminal.frontend.action.TerminalRenameTabAction">
       <i c="1" l="1794318683525" />

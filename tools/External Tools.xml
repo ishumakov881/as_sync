@@ -97,4 +97,18 @@
       <option name="WORKING_DIRECTORY" value="D:/Nonesorted/HTA/" />
     </exec>
   </tool>
+  <tool name="📐 accelerometer_rotation 0" description="Выключить автоповорот: settings put system accelerometer_rotation 0" showInMainMenu="false" showInEditor="false" showInProject="false" showInSearchPopup="false" disabled="false" useConsole="true" showConsoleOnStdOut="true" showConsoleOnStdErr="true" synchronizeAfterRun="true">
+    <exec>
+      <option name="COMMAND" value="C:\android\sdk\platform-tools\adb.exe" />
+      <option name="PARAMETERS" value="-s $Prompt$ shell settings put system accelerometer_rotation 0" />
+      <option name="WORKING_DIRECTORY" value="C:/android/sdk/platform-tools/" />
+    </exec>
+  </tool>
+  <tool name="📐 user_rotation 1" description="Поворот landscape: settings put system user_rotation 1" showInMainMenu="false" showInEditor="false" showInProject="false" showInSearchPopup="false" disabled="false" useConsole="true" showConsoleOnStdOut="true" showConsoleOnStdErr="true" synchronizeAfterRun="true">
+    <exec>
+      <option name="COMMAND" value="C:\android\sdk\platform-tools\adb.exe" />
+      <option name="PARAMETERS" value="-s $Prompt$ shell settings put system user_rotation 1" />
+      <option name="WORKING_DIRECTORY" value="C:/android/sdk/platform-tools/" />
+    </exec>
+  </tool>
 </toolSet>
